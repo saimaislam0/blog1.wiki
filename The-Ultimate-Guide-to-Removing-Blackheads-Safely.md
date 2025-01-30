@@ -44,3 +44,4 @@ Follow up with a treatment or mask for maximum effectiveness.
 # 4. Use a Clay Mask
 
 ![](https://img.bebeautiful.in/www-bebeautiful-in/how-do-clay-masks-work_1.jpg?w=300)
+for more detail:https://magictouch2004.blogspot.com/
